@@ -1,0 +1,4 @@
+# Optional dependencies for the read-only Neon + Qdrant real-data backend.
+sentence-transformers>=5.7,<7
+qdrant-client>=1.20,<2
+psycopg[binary]>=3.3,<4
